@@ -1,0 +1,7 @@
+vendor/
+data/*
+!data/SHA256SUMS
+runs/
+__pycache__/
+*.pyc
+*.pkl

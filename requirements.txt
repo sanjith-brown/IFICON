@@ -1,0 +1,16 @@
+# Versions used for the paper (Python 3.10, CUDA 12, NVIDIA L40S).
+jax[cuda12]==0.4.30
+jaxlib==0.4.30
+flax==0.10.4
+optax==0.1.7
+numpy==1.26.4
+scipy==1.11.4
+matplotlib==3.8.4
+absl-py==2.5.0
+# imported by ICON's code (data loader, models, data generation)
+tensorflow-cpu==2.15.0
+dm-haiku==0.0.12
+einshape==1.0
+transformers==4.40.2
+tokenizers==0.19.1
+torch==2.3.1        # CPU build is enough (imported by ICON's code, not used in training)

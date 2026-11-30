@@ -1,0 +1,14 @@
+{
+  "_comment": "IFICON, the paper's main model: 6 layers, 8 heads of dimension 32, width 256, MLP widening 4; 4,795,185 parameters on ICON's 19 problem types.",
+  "demo_max_num": 6,
+  "index_mode": "learn",
+  "caption_len": 0,
+  "transformer": {
+    "n_layers": 6,
+    "n_heads": 8,
+    "head_dim": 32,
+    "model_dim": 256,
+    "widening_factor": 4
+  },
+  "out_dim": 1
+}
