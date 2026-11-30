@@ -69,3 +69,6 @@ bash scripts/train.sh runs/ificon_seed3 3
 The data generation, prompt construction, masks, optimiser and analysis protocol are from ICON
 (L. Yang, S. Liu, T. Meng, S. J. Osher, PNAS 2023; L. Yang, S. Liu, S. J. Osher, ICON-LM), fetched unmodified from
 <https://github.com/LiuYangMage/in-context-operator-networks> at commit `b994edd`.
+
+## License
+MIT (see [LICENSE](LICENSE)). ICON's code, fetched by `setup_icon.sh`, keeps its own license.
