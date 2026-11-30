@@ -63,7 +63,7 @@ bash scripts/train.sh runs/ificon_seed3 3
 - **Seed:** sets the initial weights, the spike phases and the batch stream; the data are fixed. GPU arithmetic and the tf.data pipeline are not deterministic, so a rerun of the same seed does not repeat the training trajectory bit for bit.
 - **Evaluate an existing run:** `bash scripts/evaluate.sh runs/ificon_seed1`.
 - **Other locations:** if ICON's code or the data live elsewhere, set `ICON_CODE` and `DATA` before running the scripts.
-- **Short check run:** `EXTRA_ARGS="--stop_after 2000" bash scripts/train.sh runs/check 1` runs 2,000 steps. At step 0, seed 1 must show the same losses as `results/ificon_seed1`.
+- **Short check run:** `EXTRA_ARGS="--stop_after 2000" bash scripts/train.sh runs/check 1` runs 2,000 steps. At step 0, seed 1 must log the paper run's test loss 0.5809 and 1-demo test error 0.5958 (the training-batch loss varies, because the batch stream is not deterministic).
 
 ## Credits
 The data generation, prompt construction, masks, optimiser and analysis protocol are from ICON
